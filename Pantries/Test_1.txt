@@ -1,0 +1,6 @@
+Pantry name: Test_1
+Created: Nov 10 2025
+
+Pantry Items:
+Food Name                      Category                       Expiration
+-----------------------------------------------------------------------------

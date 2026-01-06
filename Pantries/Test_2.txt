@@ -1,0 +1,7 @@
+Pantry name: Test_2
+Created: Nov 10 2025
+
+Pantry Items:
+Food Name                      Category                       Expiration
+-----------------------------------------------------------------------------
+Cheese                         Dairy                          12/31/2025

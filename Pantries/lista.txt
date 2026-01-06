@@ -1,0 +1,7 @@
+Pantry name: lista
+Created: Nov 12 2025
+
+Pantry Items:
+Food Name                      Category                       Expiration
+-----------------------------------------------------------------------------
+queso                          pizza                          12/12/2025

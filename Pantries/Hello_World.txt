@@ -1,0 +1,25 @@
+Pantry name: Hello_World
+Created: Nov 12 2025
+
+Pantry Items:
+Food Name                      Category                       Expiration
+-----------------------------------------------------------------------------
+Cow                            Animal                         12/12/1212
+Cheese                         Dairy                          12/12/1223
+Onions                         Vegetable                      12/12/2000
+Eggs                           Protein                        12/12/2000
+Bacon                          Protein                        12/12/2004
+Pears                          Fruit                          12/12/2020
+Honey Mustard                  Condiment                      02/28/2025
+Bananas                        Fruit                          04/04/2025
+Maple Syrup                    Addon                          10/31/2025
+Animal Fat                     Condiment                      11/27/2025
+Pork                           Protein                        11/29/2025
+Chicken Thigh                  Protein                        11/30/2025
+Pickles                        Pickled Fruit                  12/12/2025
+cosa2                          cosa2                          12/31/2025
+Lamb                           Protein                        12/31/2025
+Dijon Mustard                  Soft Condiment                 11/27/2026
+Yogurt                         Dairy                          12/12/2026
+cosa                           cosa                           07/10/2027
+Milk                           Dairy                          23/23/3434
